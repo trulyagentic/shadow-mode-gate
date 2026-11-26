@@ -1,0 +1,30 @@
+{
+  "name": "@trulyagentic/shadow-mode-gate",
+  "version": "0.1.0",
+  "description": "Drop-in Read-Only -> Shadow-Mode -> Slack/Teams HMAC promotion middleware & empirical accuracy evaluator for LangGraph and MCP agents.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "demo:pilot": "tsx src/demo-pilot.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.2",
+    "vitest": "^4.1.9"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
